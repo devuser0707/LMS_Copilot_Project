@@ -1,0 +1,56 @@
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build directories
+/bin/
+/build/
+/out/
+/target/
+
+# Maven
+/target/
+
+# Gradle
+/.gradle/
+/gradle-app.setting
+
+# IDE files
+/.idea/
+*.iml
+.classpath
+.project
+/.settings/
+
+# VS Code
+/.vscode/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Java crash logs
+hs_err_pid*
+
+# Dependency directories (if you vendor third-party jars elsewhere)
+/lib/
+
+# Ignore the generated app jar by default
+/app.jar
